@@ -15,10 +15,10 @@ Windows 10 (1703) or newer, 64-bit. The app updates itself.
 
 1. **Paste a link** of a public profile or page. The link of a single video or reel works too.
 2. **Press Scan** and tick Videos, Reels or Photos. Only those are searched, so fewer ticks are faster.
-3. **Pick what you want.** Filter by length or size and sort the list, for example only videos over 20 minutes. *Clear filters* brings the full list back.
+3. **Pick what you want.** Filter by length and sort the list, for example only videos over 30 minutes. The length ranges are made for each profile from its longest video. *Clear filters* brings the full list back.
 4. **Press Download.** Only ticked items that are shown in the list are saved. *Stop* pauses, *Resume* goes on from the same place.
 5. **Watch them** with *Play*, or press *Open folder*. Every profile has its own folder with Videos, Reels and Photos inside.
-6. **Come back later:** click a profile in *Saved profiles* to see only what is new.
+6. **Come back later:** click a profile in *Saved profiles*. Its full list opens at once, and only new uploads are looked for.
 
 The same guide is in the app under **How to use**.
 
@@ -27,7 +27,8 @@ The same guide is in the app under **How to use**.
 - Videos, reels and photos in separate tabs and folders
 - Largest resolution and best stream Facebook offers
 - Several files at once, and several connections per file
-- Filters by length, size and saved state, with your own from-to range, and sorting
+- Filters by length (ranges fit each profile) and saved state, with your own from-to range, and sorting
+- Saved lists: a scanned profile opens at once, and a stopped scan goes on where it was
 - No duplicates: saved files are skipped, deleted ones can be downloaded again
 - Numbered files: 001 is the oldest, new uploads get the next number
 - Stopped or interrupted downloads continue where they were
